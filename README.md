@@ -95,3 +95,7 @@ Araçlar klinik karar desteği içindir, klinik değerlendirmenin yerini tutmaz.
 `lib/` klasöründeki üçüncü taraf kütüphaneler: qrcode-generator 1.4.4 (MIT, Kazuhiko Arase) ve jsQR 1.4.0 (Apache 2.0, Cosmo Wolfe). Nöbet devrinde QR kod oluşturma ve okuma için kullanılır.
 
 Başlıktaki "Vizit" yazısı DM Serif Display yazı tipinden çizilmiştir (SIL Open Font License 1.1).
+
+## Lisans
+
+Vizit [MIT lisansı](LICENSE) ile yayımlanır: kodu kullanabilir, değiştirebilir ve paylaşabilirsiniz; telif notunun korunması yeterlidir. Yazılım "olduğu gibi" sunulur, hiçbir garanti verilmez. Üçüncü taraf bileşenler kendi lisanslarına tabidir.
